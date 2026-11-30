@@ -1,0 +1,5 @@
+_recv.py
+snapshot.json
+upload_list.json
+__pycache__/
+*.pyc

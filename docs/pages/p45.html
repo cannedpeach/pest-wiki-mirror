@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>编辑指南 - PEST/虫害</title>
+<style>
+body{max-width:860px;margin:40px auto;padding:0 20px;font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2430;background:#fff}
+h1{font-size:1.9em;border-bottom:2px solid #2f5cff;padding-bottom:10px}
+h2{font-size:1.35em;margin-top:32px;color:#1b2a6b}
+a{color:#2f5cff;text-decoration:none}
+blockquote{color:#666;border-left:3px solid #ccc;margin:12px 0;padding-left:14px}
+img{max-width:100%;height:auto}
+hr{border:0;border-top:1px solid #e5e5e5;margin:28px 0}
+nav{font-size:14px;color:#888;margin-bottom:26px}
+code{background:#f4f5f7;padding:2px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<nav><a href="../index.html">← 目录</a> · <a href="https://pest.miraheze.org/wiki/%E7%BC%96%E8%BE%91%E6%8C%87%E5%8D%97">在 wiki 中查看原文</a></nav>
+<h2>编辑指南</h2>
+<p>&gt; 来源：<a href="https://pest.miraheze.org/wiki/%E7%BC%96%E8%BE%91%E6%8C%87%E5%8D%97">编辑指南</a></p>
+<h3>PEST/页头</h3>
+<li><strong>类型</strong>：指南</li>
+<h4>1. 字体样式</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| <strong>加粗</strong> || <strong>加粗</strong> || 三对单引号包住，最常用的强调<br>|-<br>| <em>斜体</em> || <em>斜体</em> || 两对单引号，书名、外文常用<br>|-<br>| <strong><em>加粗斜体</strong></em> || <strong><em>加粗斜体</strong></em> || 五对单引号，双重强调<br>|-<br>| 删除线 || 删除线 || s 标签，表示删去/作废<br>|-<br>| 删除线2 || 删除线2 || del 标签，语义上表示「删除的内容」<br>|-<br>| 下划线 || 下划线 || u 标签，但链接也是下划线，慎用<br>|-<br>| 插入线 || 插入线 || ins 标签，语义「新增的内容」<br>|-<br>| 文字上标 || 文字上标 || sup 上标，如 x²、注角<br>|-<br>| 文字下标 || 文字下标 || sub 下标，如 H₂O<br>|-<br>| 小字 || 小字 || small 缩小一号，注脚说明<br>|-<br>| 大字 || 大字 || big 放大一号<br>|-<br>| 等宽代码 || 等宽代码 || code 行内等宽，写代码/命令<br>|-<br>| 按键 || 按键 || kbd 键盘按键样式<br>|-<br>| 高亮 || 高亮 || mark 荧光笔高亮底<br>|}</p>
+<h4>2. 特殊文字效果（本站专属）</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| 机密 || 机密 || ① 常驻遮挡：文字一直遮住，永不显示（真·机密用这个）<br>|-<br>| 悬停显示 || 悬停显示 || ② 悬停显示（完整写法）：鼠标移上去显出文字<br>|-<br>| 悬停显示 || 悬停显示 || ③ 悬停显示（一键短名）：hm-hide 等价于 ②，更好记<br>|-<br>| 蓝字 || 蓝字 || 行内 style 改颜色（本站链接蓝 #7ea1ff）<br>|-<br>| 克莱因蓝底 || 克莱因蓝底 || 改底色，本站主色 #002FA7<br>|}<br>说明：本站 Common.css 定义了三种「黑格遮盖」用法，任何页面都能直接用——</p>
+<li>hm-redacted 常驻遮挡，永不显示（适合真正不能泄露的信息）。</li>
+<li>hm-redacted hm-redacted--hover 悬停显示（完整写法）。</li>
+<li>hm-hide 悬停显示（一键短名，等价于上一条，推荐日常用）。</li>
+<p>把鼠标移到上面「悬停显示」的黑格上，就能看到文字浮现。用于遮剧透、待公开设定等。</p>
+<h4>3. 列表</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| * 第一项</p>
+<li>第二项</li>
+<li>子项 || 第一项第二项子项 || 星号 = 无序；两个星号 = 缩进一层</li>
+<p>|-<br>| # 第一项</p>
+<li>第二项</li>
+<li>子项 || 第一项第二项子项 || 井号 = 有序，自动编号 1. 2. 3.</li>
+<p>|-<br>| ; 名词 : 定义 || 名词定义 || 分号=词条，冒号=定义，自动缩进<br>|-<br>| : 缩进一行<br>:: 缩进两行 || 缩进一行缩进两行 || 冒号 = 缩进（回复对话常用）<br>|}</p>
+<h4>4. 标题与目录</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| = 一级 = || （页面主标题，一般不用） || 一个等号，等于页面名，极少手写<br>|-<br>| == 二级 == || （本页各小节标题就是这个） || 两个等号，最常用的小节<br>|-<br>| === 三级 === || （更细一级） || 三个等号<br>|-<br>| || （隐藏目录） || 魔法字，隐藏右侧目录<br>|-<br>| || （强制显示目录） || 魔法字，强制显示目录<br>|-<br>| || （去掉每节的「编辑」） || 魔法字，隐藏章节编辑链接<br>|}</p>
+<h4>5. 链接</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| 人物列表 || 人物列表 || 内部链接，蓝字<br>|-<br>| 点这里 || 点这里 || 竖线后是显示文字<br>|-<br>| 跳本节 || 跳本节 || 井号+锚点，跳本页章节<br>|-<br>| <a href="https://pest.miraheze.org">官网</a> || <a href="https://pest.miraheze.org">官网</a> || 外部链接，空格后是文字<br>|-<br>| :分类:角色 || :分类:角色 || 冒号开头 = 链到分类页而非归类<br>|-<br>| 图.png || 图.png || 插入图片（详见第 7 节）<br>|}</p>
+<h4>6. 表格</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| {| class=&quot;wikitable&quot;<br>! 表头A !! 表头B<br>|-<br>| 甲 || 乙<br>|} || 表头A表头B甲乙 || {|开、|}闭、|-换行、!表头、|单元格<br>|-<br>| {| class=&quot;wikitable&quot;<br>|+ 表格标题<br>|-<br>! 甲 !! 乙<br>|} || 表格标题甲乙 || |+ 是表格标题（caption）<br>|}</p>
+<h4>7. 图片</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 效果说明 !! 解释<br>|-<br>| 图.png || 原尺寸 || 直接插入原图<br>|-<br>| 图.png || 缩略图 || thumb 生成带框缩略图<br>|-<br>| 图.png || 缩略图+宽200 || 加尺寸<br>|-<br>| 图.png || 靠右+说明 || 位置：左/右/居中，说明写最后<br>|-<br>| 图.png || 无框+宽100 || frameless 无框<br>|}</p>
+<h4>8. 引用与脚注</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| 这是正文脚注内容 || 正文后出现上标[1] || ref 生成引用编号<br>|-<br>| || （页尾列出所有脚注） || 放一次，收集全部 ref<br>|-<br>| 引用块文字 || 引用块文字 || blockquote 引用块，整体缩进<br>|}</p>
+<h4>9. 代码块</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| 行首一个空格 || 行首一个空格 || 行首空格 = 等宽代码块<br>|-<br>| 预格式化 || 预格式化 || pre 标签保留换行和空格<br>|-<br>| 行内代码 || 行内代码 || 行内等宽<br>|}</p>
+<h4>10. 折叠 / 展开</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>|<br>要折叠的内容<br>|| （可点开折叠块） || 原生折叠，默认收起，点标题展开<br>|-<br>|<br>默认展开、可收起<br>|| （默认展开） || 去掉 mw-collapsed 就是默认展开<br>|}</p>
+<h4>11. 分隔与换行</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| ---- || || 四个减号，水平分隔线<br>|-<br>| 第一行 第二行 || 第一行 第二行 || br 强制换行，不新起段落<br>|-<br>| || || 不换行空格，两个 = 缩进<br>|}</p>
+<h4>12. 其他魔术字与函数</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 作用 !! 解释<br>|-<br>|</p>
+<p><em>DISPLAYTITLE:标题</em></p>
+<p>|| 改显示标题 || 页面标题与 URL 不同时用<br>|-<br>|</p>
+<p><em>PAGENAME</em></p>
+<p>|| 输出页名 || 自动替换为当前页名<br>|-<br>| #REDIRECT 目标 || 重定向 || 整页只写这一行<br>|-<br>| ~~~~ || 签名 || 用户名 + 时间，讨论页用<br>|-<br>| ~~~~~ || 时间戳 || 只要时间<br>|}</p>
+<h4>13. 注释与原文</h4>
+<p>{| class=&quot;wikitable pest-guide&quot;<br>! 源代码 !! 实际效果 !! 解释<br>|-<br>| || （读者看不到） || 编辑时可见，给自己留备注<br>|-<br>|</p>
+<p><em>角色档案</em></p>
+<p>||</p>
+<p><em>角色档案</em></p>
+<p>|| nowiki 让内容当纯文本，不解析模板<br>|}</p>
+</body>
+</html>
