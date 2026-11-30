@@ -1,0 +1,32 @@
+name: Sync PEST Wiki Mirror
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch snapshot from wiki
+        run: python fetch_snapshot.py
+      - name: Build static mirror
+        run: PEST_SNAPSHOT=snapshot.json python build_mirror.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "chore: sync mirror" && git push; fi
