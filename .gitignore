@@ -3,6 +3,5 @@ snapshot.json
 upload_list.json
 __pycache__/
 *.pyc
-.github/workflows/sync.yml
 _*.js
 .deps/
