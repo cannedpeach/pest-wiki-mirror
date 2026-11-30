@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .github/workflows/sync.yml
 _*.js
+.deps/
