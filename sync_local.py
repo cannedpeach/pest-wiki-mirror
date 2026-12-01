@@ -12,6 +12,17 @@ import sys
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 
+def git_cmd(args, **kw):
+    """Run git with the current session proxy (port changes between sessions)."""
+    cmd = ["git"]
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+    if proxy:
+        cmd += ["-c", "http.sslBackend=openssl",
+                "-c", "http.proxy=" + proxy, "-c", "https.proxy=" + proxy]
+    cmd += args
+    return run(cmd, **kw)
+
+
 def run(cmd, **kw):
     print("\n>>> " + " ".join(cmd))
     r = subprocess.run(cmd, cwd=BASE, **kw)
@@ -41,14 +52,14 @@ def main():
     run([sys.executable, "build_mirror.py"], env=env)
 
     print("\n[3/3] 推送到 GitHub...")
-    run(["git", "add", "-A", "docs"])
+    git_cmd(["add", "-A", "docs"])
     # 只有内容变化才提交
     chk = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=BASE)
     if chk.returncode == 0:
         print("内容无变化，无需提交。")
     else:
-        run(["git", "commit", "-m", "chore: sync mirror (local)"])
-        run(["git", "push", "-u", "origin", "main"])
+        git_cmd(["commit", "-m", "chore: sync mirror (local)"])
+        git_cmd(["push", "-u", "origin", "main"])
     print("\n完成！稍等片刻访问 https://cannedpeach.github.io/pest-wiki-mirror/ 查看。")
 
 
