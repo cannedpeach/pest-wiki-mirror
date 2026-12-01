@@ -3,137 +3,137 @@
 > AI 可读的静态镜像。每个条目同时提供 HTML 与 Markdown 版本。
 > 镜像地址由 GitHub Pages 提供，纯静态、无需登录即可访问。
 
-- [世界观](pages/p43.html): 伊甸的世界设定总览。
+- [世界观](pages/p43.html): 一颗大部分由海洋，与部分大陆组成的蓝色星球，名为伊甸
   - Markdown: pages/p43.md
-- [二创](pages/p127.html): 二创——同人与二创作品。
+- [二创](pages/p127.html): PEST Wiki 档案条目
   - Markdown: pages/p127.md
-- [人物列表](pages/p103.html): PEST Wiki 条目
+- [人物列表](pages/p103.html): PEST Wiki 档案条目
   - Markdown: pages/p103.md
-- [人类](pages/p112.html): 人类 — 植物文明中的角色与血脉家族。
+- [人类](pages/p112.html): 人类 — 植物文明中的角色与血脉家族
   - Markdown: pages/p112.md
-- [人类通史](pages/p108.html): 植物文明编年史
+- [人类通史](pages/p108.html): PEST Wiki 档案条目
   - Markdown: pages/p108.md
-- [仙人掌](pages/p7.html): PEST Wiki 条目
+- [仙人掌](pages/p7.html): PEST Wiki 档案条目
   - Markdown: pages/p7.md
-- [伊丽莎白·埃弗格林](pages/p8.html): PEST Wiki 条目
+- [伊丽莎白·埃弗格林](pages/p8.html): PEST Wiki 档案条目
   - Markdown: pages/p8.md
-- [伊甸地理](pages/p110.html): 伊甸——植物文明的核心区域。
+- [伊甸地理](pages/p110.html): 伊甸——植物文明的核心区域
   - Markdown: pages/p110.md
-- [伽珀妮卡](pages/p9.html): PEST Wiki 条目
+- [伽珀妮卡](pages/p9.html): PEST Wiki 档案条目
   - Markdown: pages/p9.md
-- [佩希卡](pages/p240.html): PEST Wiki 条目
+- [佩希卡](pages/p240.html): PEST Wiki 档案条目
   - Markdown: pages/p240.md
-- [八重·千华](pages/p10.html): PEST Wiki 条目
+- [八重·千华](pages/p10.html): PEST Wiki 档案条目
   - Markdown: pages/p10.md
-- [八重·散华](pages/p11.html): PEST Wiki 条目
+- [八重·散华](pages/p11.html): PEST Wiki 档案条目
   - Markdown: pages/p11.md
-- [八重樱华家族](pages/p12.html): 「刹那即永恒——在最美的瞬间凋落，是这个家族最高的荣耀。」
+- [八重樱华家族](pages/p12.html): 「刹那即永恒——在最美的瞬间凋落，是这个家族最高的荣耀
   - Markdown: pages/p12.md
-- [关系网](pages/p288.html): 01
+- [关系网](pages/p288.html): RELATIONSHIP NETWORK
   - Markdown: pages/p288.md
-- [博物](pages/p115.html): 博物 — 植物、矿物与各类可归档的存在。
+- [博物](pages/p115.html): 博物 — 植物、矿物与各类可归档的存在
   - Markdown: pages/p115.md
-- [历史](pages/p113.html): 历史 — 文字记录的事件、纪事与过往。
+- [历史](pages/p113.html): 历史 — 文字记录的事件、纪事与过往
   - Markdown: pages/p113.md
-- [图片](pages/p117.html): 图片——本 wiki 的图像与插画收藏。全部图片自动收录，可按文件名搜索、按是否被页面使用筛选；点开可看尺寸、上传者与使用页面。正在读取图片…
+- [图片](pages/p117.html): 图片——本 wiki 的图像与插画收藏
   - Markdown: pages/p117.md
-- [地理](pages/p114.html): 地理 — 阿卡迪亚及其周边的一切地点。
+- [地理](pages/p114.html): 地理 — 阿卡迪亚及其周边的一切地点
   - Markdown: pages/p114.md
-- [埃弗格林家族](pages/p13.html): 「荆棘是盾，玫瑰是剑。这个家族从未需要解释自己。」
+- [埃弗格林家族](pages/p13.html): 埃弗格林家族是植物文明秩序体系的奠基柱石之一
   - Markdown: pages/p13.md
-- [奥莉西娅·埃弗格林](pages/p15.html): PEST Wiki 条目
+- [奥莉西娅·埃弗格林](pages/p15.html): PEST Wiki 档案条目
   - Markdown: pages/p15.md
-- [妮可蒂亚娜·珂赫芭](pages/p16.html): PEST Wiki 条目
+- [妮可蒂亚娜·珂赫芭](pages/p16.html): PEST Wiki 档案条目
   - Markdown: pages/p16.md
-- [妲图拉·拉克西斯](pages/p17.html): PEST Wiki 条目
+- [妲图拉·拉克西斯](pages/p17.html): PEST Wiki 档案条目
   - Markdown: pages/p17.md
-- [学院](pages/p111.html): 学院 — 伊甸 · 阿卡迪亚学院的机构、制度与日常。
+- [学院](pages/p111.html): 学院 — 伊甸 · 阿卡迪亚学院的机构、制度与日常
   - Markdown: pages/p111.md
-- [学院简介](pages/p102.html): 阿卡迪亚学院是人类文明秩序体系中的高等学府。
+- [学院简介](pages/p102.html): 阿卡迪亚学院是人类文明秩序体系中的高等学府
   - Markdown: pages/p102.md
-- [家族](pages/p40.html): 植物文明秩序体系中的家族血脉。
+- [家族](pages/p40.html): 植物文明秩序体系中的家族血脉
   - Markdown: pages/p40.md
-- [尤加利·格洛布](pages/p18.html): PEST Wiki 条目
+- [尤加利·格洛布](pages/p18.html): PEST Wiki 档案条目
   - Markdown: pages/p18.md
 - [师生名录](pages/p246.html): 1. REDIRECT 人物列表
   - Markdown: pages/p246.md
-- [帕帕维尔·克洛托](pages/p19.html): PEST Wiki 条目
+- [帕帕维尔·克洛托](pages/p19.html): PEST Wiki 档案条目
   - Markdown: pages/p19.md
-- [库卡·伊利亚帕](pages/p20.html): PEST Wiki 条目
+- [库卡·伊利亚帕](pages/p20.html): PEST Wiki 档案条目
   - Markdown: pages/p20.md
-- [弗雷·艾弗格林](pages/p21.html): PEST Wiki 条目
+- [弗雷·艾弗格林](pages/p21.html): PEST Wiki 档案条目
   - Markdown: pages/p21.md
-- [文章](pages/p245.html): 纪事
+- [文章](pages/p245.html): PEST Wiki 档案条目
   - Markdown: pages/p245.md
-- [斯提克斯梦会](pages/p22.html): PEST Wiki 条目
+- [斯提克斯梦会](pages/p22.html): PEST Wiki 档案条目
   - Markdown: pages/p22.md
-- [游戏](pages/p120.html): 游戏——游戏相关内容。
+- [游戏](pages/p120.html): PEST Wiki 档案条目
   - Markdown: pages/p120.md
-- [滇·诺纱](pages/p23.html): PEST Wiki 条目
+- [滇·诺纱](pages/p23.html): PEST Wiki 档案条目
   - Markdown: pages/p23.md
-- [漫画](pages/p126.html): 漫画——漫画与分镜。
+- [漫画](pages/p126.html): PEST Wiki 档案条目
   - Markdown: pages/p126.md
-- [玛加莉丝·康瓦拉](pages/p24.html): PEST Wiki 条目
+- [玛加莉丝·康瓦拉](pages/p24.html): PEST Wiki 档案条目
   - Markdown: pages/p24.md
-- [珂赫芭家族](pages/p25.html): 「」
+- [珂赫芭家族](pages/p25.html): 珂赫芭家族的财富根源是烟草贸易
   - Markdown: pages/p25.md
-- [生物](pages/p116.html): 现存的动物因为本质是魔素的原因，因此整体都是可被使用的不可再生资源。
+- [生物](pages/p116.html): 现存的动物因为本质是魔素的原因，因此整体都是可被使用的不可再生资源
   - Markdown: pages/p116.md
-- [白水](pages/p284.html): PEST Wiki 条目
+- [白水](pages/p284.html): PEST Wiki 档案条目
   - Markdown: pages/p284.md
-- [社团](pages/p104.html): PEST Wiki 条目
+- [社团](pages/p104.html): PEST Wiki 档案条目
   - Markdown: pages/p104.md
-- [禅达娜 卡鲁娜](pages/p26.html): PEST Wiki 条目
+- [禅达娜 卡鲁娜](pages/p26.html): PEST Wiki 档案条目
   - Markdown: pages/p26.md
-- [种族](pages/p106.html): 植物文明的人类种族。
+- [种族](pages/p106.html): PEST Wiki 档案条目
   - Markdown: pages/p106.md
-- [科目](pages/p105.html): 课程体系
+- [科目](pages/p105.html): PEST Wiki 档案条目
   - Markdown: pages/p105.md
-- [立绘](pages/p125.html): 立绘——角色立绘与设定图。
+- [立绘](pages/p125.html): PEST Wiki 档案条目
   - Markdown: pages/p125.md
-- [米莫纱·森希缇雅](pages/p27.html): PEST Wiki 条目
+- [米莫纱·森希缇雅](pages/p27.html): PEST Wiki 档案条目
   - Markdown: pages/p27.md
-- [纪事](pages/p42.html): 与「虫」相关的记录、事件与故事正文。
+- [纪事](pages/p42.html): 与「虫」相关的记录、事件与故事正文
   - Markdown: pages/p42.md
-- [组织](pages/p41.html): 学院内外存在的各类组织与势力。
+- [组织](pages/p41.html): 学院内外存在的各类组织与势力
   - Markdown: pages/p41.md
 - [编辑指南](pages/p45.html): {| class="wikitable pest-guide"
   - Markdown: pages/p45.md
-- [艾格安斯](pages/p28.html): PEST Wiki 条目
+- [艾格安斯](pages/p28.html): PEST Wiki 档案条目
   - Markdown: pages/p28.md
-- [苏尔·吉拉](pages/p29.html): PEST Wiki 条目
+- [苏尔·吉拉](pages/p29.html): PEST Wiki 档案条目
   - Markdown: pages/p29.md
-- [萨尔塔](pages/p30.html): PEST Wiki 条目
+- [萨尔塔](pages/p30.html): PEST Wiki 档案条目
   - Markdown: pages/p30.md
-- [萨缇瓦·帕西忒亚](pages/p31.html): PEST Wiki 条目
+- [萨缇瓦·帕西忒亚](pages/p31.html): PEST Wiki 档案条目
   - Markdown: pages/p31.md
-- [葛蕾丝·艾弗格林](pages/p32.html): PEST Wiki 条目
+- [葛蕾丝·艾弗格林](pages/p32.html): PEST Wiki 档案条目
   - Markdown: pages/p32.md
-- [虫族](pages/p44.html): 虫族 — 被称为「害虫」的另一侧文明。
+- [虫族](pages/p44.html): 虫族 — 被称为「害虫」的另一侧文明
   - Markdown: pages/p44.md
-- [虫族家族](pages/p268.html): 虫族的巢群与族群。
+- [虫族家族](pages/p268.html): PEST Wiki 档案条目
   - Markdown: pages/p268.md
-- [虫族种族](pages/p107.html): 虫族的族群与亚种。
+- [虫族种族](pages/p107.html): PEST Wiki 档案条目
   - Markdown: pages/p107.md
-- [虫族组织](pages/p269.html): 虫族内部的势力与组织。
+- [虫族组织](pages/p269.html): PEST Wiki 档案条目
   - Markdown: pages/p269.md
-- [虫族角色](pages/p236.html): PEST Wiki 条目
+- [虫族角色](pages/p236.html): PEST Wiki 档案条目
   - Markdown: pages/p236.md
-- [虫族通史](pages/p109.html): 虫族编年史
+- [虫族通史](pages/p109.html): PEST Wiki 档案条目
   - Markdown: pages/p109.md
-- [视频](pages/p118.html): 视频——视频与影像记录。
+- [视频](pages/p118.html): PEST Wiki 档案条目
   - Markdown: pages/p118.md
-- [角色名录](pages/p39.html): 阿卡迪亚学院学生与教师名录。
+- [角色名录](pages/p39.html): 阿卡迪亚学院学生与教师名录
   - Markdown: pages/p39.md
-- [贝拉·阿特洛波斯](pages/p36.html): PEST Wiki 条目
+- [贝拉·阿特洛波斯](pages/p36.html): PEST Wiki 档案条目
   - Markdown: pages/p36.md
 - [赫卡忒家族](pages/p37.html): 领地与据点：③ 资源来源 （妮可蒂亚娜支系：贸易与家族商业网络；曼陀罗/颠茄支系：占卜服务与情报）
   - Markdown: pages/p37.md
-- [音乐](pages/p119.html): 音乐——音乐与声音。
+- [音乐](pages/p119.html): PEST Wiki 档案条目
   - Markdown: pages/p119.md
 - [首页](pages/p1.html): // ARCADIA ARCHIVE TERMINAL · REC
   - Markdown: pages/p1.md
 - [魔素](pages/p274.html): 魔素是这个世界能量的具象化，由自然中的各类能量凝结而成，也充满了自然的各处
   - Markdown: pages/p274.md
-- [鼠尾草](pages/p38.html): PEST Wiki 条目
+- [鼠尾草](pages/p38.html): PEST Wiki 档案条目
   - Markdown: pages/p38.md

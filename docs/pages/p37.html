@@ -1,32 +1,100 @@
-<!DOCTYPE html>
-<html lang="zh-Hans">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>赫卡忒家族 - PEST/虫害</title>
-<style>
-body{max-width:860px;margin:40px auto;padding:0 20px;font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2430;background:#fff}
-h1{font-size:1.9em;border-bottom:2px solid #2f5cff;padding-bottom:10px}
-h2{font-size:1.35em;margin-top:32px;color:#1b2a6b}
-a{color:#2f5cff;text-decoration:none}
-blockquote{color:#666;border-left:3px solid #ccc;margin:12px 0;padding-left:14px}
-img{max-width:100%;height:auto}
-hr{border:0;border-top:1px solid #e5e5e5;margin:28px 0}
-nav{font-size:14px;color:#888;margin-bottom:26px}
-code{background:#f4f5f7;padding:2px 5px;border-radius:4px}
-</style>
-</head>
-<body>
-<nav><a href="../index.html">← 目录</a> · <a href="https://pest.miraheze.org/wiki/%E8%B5%AB%E5%8D%A1%E5%BF%92%E5%AE%B6%E6%97%8F">在 wiki 中查看原文</a></nav>
-<h2>赫卡忒家族</h2>
-<p>&gt; 来源：<a href="https://pest.miraheze.org/wiki/%E8%B5%AB%E5%8D%A1%E5%BF%92%E5%AE%B6%E6%97%8F">赫卡忒家族</a></p>
-<h3>PEST/页头</h3>
-<li><strong>类型</strong>：家族</li>
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>赫卡忒家族 - PEST/虫害</title><style>
+:root{
+ --pest-bg-deep:#14161a;--pest-bg-body:#1b1e24;--pest-surface:#23272f;--pest-surface-hi:#2b3038;
+ --pest-border:rgba(255,255,255,.08);--pest-border-hi:rgba(0,47,167,.55);
+ --pest-klein:#002FA7;--pest-klein-soft:#1f4fd8;--pest-klein-glow:rgba(0,47,167,.35);
+ --pest-accent:#4d7cff;--pest-text:#e8eaed;--pest-text-dim:#a7adb8;--pest-text-mute:#7d8491;
+ --pest-radius:14px;--pest-radius-sm:10px;--pest-shadow:0 8px 24px rgba(0,0,0,.45);
+ --pest-gap:18px;--pest-maxw:1280px;
+}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--pest-bg-body);color:var(--pest-text);
+ font:14px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--pest-accent);text-decoration:none}
+.top{height:46px;background:var(--pest-klein);display:flex;align-items:center;gap:10px;
+ padding:0 22px;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+.top .search{height:30px;flex:1;max-width:1050px;background:#0a1c52;
+ border:1px solid rgba(255,255,255,.18);border-radius:6px;color:#c9d6ff;
+ padding:0 12px;display:flex;align-items:center;gap:8px;font-size:13px}
+.top .ico{width:26px;height:26px;border:1px solid rgba(255,255,255,.3);border-radius:6px;
+ display:grid;place-items:center;color:#fff;font-size:13px}
+.brand{max-width:var(--pest-maxw);margin:0 auto;padding:22px 26px 10px;
+ display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:12px;
+ background:linear-gradient(145deg,#263a86,#0e1a4a);display:grid;place-items:center;
+ border:1px solid var(--pest-border-hi);font-size:20px}
+.brand h1{margin:0;font-size:24px;letter-spacing:.5px;font-weight:800}
+.brand .nav{margin-top:4px;display:flex;gap:16px;font-size:12px;color:var(--pest-text-dim)}
+.brand .nav b{color:var(--pest-text)}
+.brand .right{margin-left:auto;text-align:right}
+.brand .right .n{font-size:22px;font-weight:800;line-height:1}
+.brand .right .l{font-size:11px;color:var(--pest-text-mute)}
+.wrap{max-width:var(--pest-maxw);margin:0 auto;padding:0 26px 60px}
+.sec{margin-top:44px}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.sec-h .no{font:12px ui-monospace,monospace;color:var(--pest-accent)}
+.sec-h h3{margin:0;font-size:16px;font-weight:700}
+.sec-h .en{margin-left:auto;font:11px ui-monospace,monospace;letter-spacing:2px;color:var(--pest-text-mute)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pest-gap)}
+.card{background:var(--pest-surface);border:1px solid var(--pest-border);
+ border-radius:var(--pest-radius);overflow:hidden;box-shadow:var(--pest-shadow);
+ transition:.18s;display:block;color:inherit;text-decoration:none}
+.card:hover{transform:translateY(-3px);border-color:var(--pest-border-hi);
+ box-shadow:0 12px 30px rgba(0,47,167,.28)}
+.card .thumb{height:132px;background:#101216;position:relative;overflow:hidden;
+ background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:22px 22px}
+.card .thumb img{width:100%;height:100%;object-fit:contain;object-position:center top}
+.card .thumb .ph{position:absolute;inset:0;display:grid;place-items:center;
+ color:#39404d;font:700 34px ui-monospace,monospace}
+.card .bd{padding:14px 16px 16px}
+.card .no{font:11px ui-monospace,monospace;color:var(--pest-text-mute);
+ display:flex;justify-content:space-between}
+.card .no em{font-style:normal;letter-spacing:1px}
+.card h4{margin:8px 0 6px;font-size:15px}
+.card p{margin:0;color:var(--pest-text-dim);font-size:12px;line-height:1.5;min-height:36px}
+.card .tags{margin-top:12px;font-size:11px;color:var(--pest-text-mute)}
+.note{margin-top:40px;padding:14px 18px;background:var(--pest-surface);
+ border:1px solid var(--pest-border);border-left:3px solid var(--pest-accent);
+ border-radius:8px;color:var(--pest-text-dim);font-size:12px}
+.note code{background:#101216;padding:2px 5px;border-radius:4px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}}
+
+.hero{display:none}
+.crumb{max-width:var(--pest-maxw);margin:18px auto 0;padding:0 26px;font-size:12px;color:var(--pest-text-mute)}
+.crumb a{color:var(--pest-accent);text-decoration:none}
+.detail{max-width:var(--pest-maxw);margin:16px auto 60px;padding:0 26px}
+.dh{margin-bottom:18px;border-bottom:1px solid var(--pest-border);padding-bottom:16px}
+.dh .tag{font:11px ui-monospace,monospace;letter-spacing:2px;color:var(--pest-accent)}
+.dh h1{margin:8px 0 4px;font-size:32px}
+.dh .src{font-size:12px;color:var(--pest-text-mute)}
+.grid{display:grid;grid-template-columns:300px 1fr;gap:20px}
+.panel{background:var(--pest-surface);border:1px solid var(--pest-border);
+ border-radius:var(--pest-radius);box-shadow:var(--pest-shadow);overflow:hidden;margin-bottom:18px}
+.art{background:var(--pest-surface);border:1px solid var(--pest-border);
+ border-radius:var(--pest-radius);overflow:hidden;box-shadow:var(--pest-shadow);align-self:start}
+.art img{width:100%;display:block;background:#0e1014}
+.panel .ph{padding:18px 20px;border-bottom:1px solid var(--pest-border);
+ font:12px ui-monospace,monospace;letter-spacing:1.5px;color:var(--pest-text-dim)}
+.flds{padding:8px 20px 18px}
+.fld{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.04);font-size:13px}
+.fld span{color:var(--pest-text-mute);min-width:84px}
+.fld b{font-weight:600;color:var(--pest-text)}
+.body{padding:18px 22px;color:var(--pest-text-dim)}
+.body h2,.body h3{color:var(--pest-text)}
+.body h2{font-size:18px;border-bottom:1px solid var(--pest-border);padding-bottom:6px;margin-top:22px}
+.body h3{font-size:15px;margin-top:18px}
+.body li{margin:4px 0 4px 20px}
+.body blockquote{border-left:3px solid var(--pest-accent);padding-left:14px;color:var(--pest-text-dim);margin:12px 0}
+.body hr{border:0;border-top:1px solid var(--pest-border);margin:22px 0}
+.body img{max-width:100%}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="top"><div class="search">⌕ PEST ARCHIVE MIRROR</div><div class="ico">◔</div><div class="ico">✉</div><div class="ico">◉</div></div><div class="crumb"><a href="../index.html">镜像首页</a> › 家族与组织 › <b>赫卡忒家族</b></div><div class="detail"><div class="dh"><div class="tag">家族与组织 · ARCHIVE FILE</div><h1>赫卡忒家族</h1><div class="src">来源：https://pest.miraheze.org/wiki/%E8%B5%AB%E5%8D%A1%E5%BF%92%E5%AE%B6%E6%97%8F</div></div><div class="grid"><div><div class="panel"><div class="ph">// 基础资料 PROFILE</div><div class="flds"><div class="fld"><span>类型</span><b>家族</b></div></div></div><div class="panel"><div class="ph">// 档案正文 ARCHIVE</div><div class="body"><h3>PEST/页头</h3>
 <h4>权力结构</h4>
 <p><strong>领地与据点</strong>：③ 资源来源 （妮可蒂亚娜支系：贸易与家族商业网络；曼陀罗/颠茄支系：占卜服务与情报）</p>
 <h4>矛盾</h4>
 <p><strong>内部矛盾</strong>：家族已分散多代，各支系之间几乎没有横向联系；妮可蒂亚娜的商人立场与曼陀罗/颠茄的占卜师背景完全不同，&quot;家族&quot;的凝聚力本就脆弱<br><strong>与主线的交织点</strong>：妲图拉寻找真相的过程将逐步揭开家族秘密；公主血脉的觉醒与左眼的复原可能是同一条成长弧线；妮可蒂亚娜是否会在关键时刻选择站队将影响家族力量的走向</p>
 <h4>未整理设定</h4>
-<p>赫卡忒家族以希腊幽冥巫术女神赫卡忒为名，是茄科植系公认的皇室与领袖家族。家族核心能力源于命运三相——感知过去、现在与未来，掌握他人看不见的边界与秘密。 【全盛时期】 在很久很久以前，赫卡忒家族是整个世界公认的伟大神巫——她们的预言指引着战争与和平，她们的判断被奉为神谕，植系与虫族都对这个家族怀有深深的敬爱与信赖。 【命运的转折：那一次失误的预言】 然而有一天，家族的预言与判断出了问题。在她们发布的神谕中，虫族被描绘为敌人、刽子手、怪物。 后来有人试图追溯真相，发现了一段被遗忘的历史：赫卡忒家族的那一代皇室，与罂粟科先祖之间存在一段爱情。两人能力相异——一者掌握命运之线，一者以魔素渗透感知——深度的交融与共鸣本是最亲密的信任，却在无意间让预言的感知通道发生了扭曲。那一次神谕，看见的是两种能力彼此干涉后产生的幻象，而非真实的命运。 没有人知道他们是否曾意识到这一点。爱情与灾难几乎同时发生，来不及被厘清，便已被愤怒与流言淹没。两族之间的矛盾迅速发酵，信任崩塌，积怨层叠。 植系与虫族的裂痕由此埋下，并随着时间越来越深。赫卡忒家族也在这场灾难中失去了神巫的权威——曾经因她们的预言而凝聚的世界，如今因同一个预言而分崩离析。家族声望一落千丈，各支系在随后的动荡中流落四方，规模急剧缩减。 【战乱中的幸存者：烟草支系】 在赫卡忒家族的各支系中，烟草支系原本是最默默无闻的旁系——没有强大的预言能力，没有显赨的血脉天赋，青史上相局无名。然而正是这一点，让她们在大灭之中幸免于难。 当预言失误引发了两族裂烈、赫卡忒家族山倒之时，那些辉煌的主干支系因为博得了太多注目而成为众奸的靶が、托山倒墒的牢笼。烟草支系却因为无名无利、不在任何人的清算列表上，情惁之中惄惁滴溜地逃过了一劫。 战乱平息后，其他分支均已落破或人丁凋零。烟草家却靳靳地用范围内所予不多的剑橘句，在混乱的废墟上做起了买卖与交换，一代一代经营，慈成了庞大的商业帝国。她们用价格換来了省略掉的血统骄傲，却用财富与人脉括了整个废墟时代的资源。平平无奇所以活下来，活下来之后成了赫卡忒家族山倒后唯一真正兴旺的一支。 【现状】 其中曼陀罗/颠茄所在的旁系小家庭规模极小，世代以占卜为生，几乎与大家族的皇室历史切断了联系。现任永梦会会长罂粟（帕帕维尔·克洛托）与茄科无血缘关系，但利用自身能力制造了&quot;家族同源&quot;的错觉，以祖上情同家人的深厚情谊为基础，让茄科成员误以为回归了大家族——实际上是被纳入了她的势力版图。 真正的皇室公主血脉传承至今，由妲图拉·拉克西斯承继，但此事尚未被任何人（包括妲图拉本人）知晓。</p>
-</body>
-</html>
+<p>赫卡忒家族以希腊幽冥巫术女神赫卡忒为名，是茄科植系公认的皇室与领袖家族。家族核心能力源于命运三相——感知过去、现在与未来，掌握他人看不见的边界与秘密。 【全盛时期】 在很久很久以前，赫卡忒家族是整个世界公认的伟大神巫——她们的预言指引着战争与和平，她们的判断被奉为神谕，植系与虫族都对这个家族怀有深深的敬爱与信赖。 【命运的转折：那一次失误的预言】 然而有一天，家族的预言与判断出了问题。在她们发布的神谕中，虫族被描绘为敌人、刽子手、怪物。 后来有人试图追溯真相，发现了一段被遗忘的历史：赫卡忒家族的那一代皇室，与罂粟科先祖之间存在一段爱情。两人能力相异——一者掌握命运之线，一者以魔素渗透感知——深度的交融与共鸣本是最亲密的信任，却在无意间让预言的感知通道发生了扭曲。那一次神谕，看见的是两种能力彼此干涉后产生的幻象，而非真实的命运。 没有人知道他们是否曾意识到这一点。爱情与灾难几乎同时发生，来不及被厘清，便已被愤怒与流言淹没。两族之间的矛盾迅速发酵，信任崩塌，积怨层叠。 植系与虫族的裂痕由此埋下，并随着时间越来越深。赫卡忒家族也在这场灾难中失去了神巫的权威——曾经因她们的预言而凝聚的世界，如今因同一个预言而分崩离析。家族声望一落千丈，各支系在随后的动荡中流落四方，规模急剧缩减。 【战乱中的幸存者：烟草支系】 在赫卡忒家族的各支系中，烟草支系原本是最默默无闻的旁系——没有强大的预言能力，没有显赨的血脉天赋，青史上相局无名。然而正是这一点，让她们在大灭之中幸免于难。 当预言失误引发了两族裂烈、赫卡忒家族山倒之时，那些辉煌的主干支系因为博得了太多注目而成为众奸的靶が、托山倒墒的牢笼。烟草支系却因为无名无利、不在任何人的清算列表上，情惁之中惄惁滴溜地逃过了一劫。 战乱平息后，其他分支均已落破或人丁凋零。烟草家却靳靳地用范围内所予不多的剑橘句，在混乱的废墟上做起了买卖与交换，一代一代经营，慈成了庞大的商业帝国。她们用价格換来了省略掉的血统骄傲，却用财富与人脉括了整个废墟时代的资源。平平无奇所以活下来，活下来之后成了赫卡忒家族山倒后唯一真正兴旺的一支。 【现状】 其中曼陀罗/颠茄所在的旁系小家庭规模极小，世代以占卜为生，几乎与大家族的皇室历史切断了联系。现任永梦会会长罂粟（帕帕维尔·克洛托）与茄科无血缘关系，但利用自身能力制造了&quot;家族同源&quot;的错觉，以祖上情同家人的深厚情谊为基础，让茄科成员误以为回归了大家族——实际上是被纳入了她的势力版图。 真正的皇室公主血脉传承至今，由妲图拉·拉克西斯承继，但此事尚未被任何人（包括妲图拉本人）知晓。</p></div></div></div></div></div></body></html>
