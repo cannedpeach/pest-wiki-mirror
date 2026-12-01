@@ -470,7 +470,7 @@ const DATA=__DATA__, GROUPS=__GROUPS__;
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const wrap=document.getElementById('sections');
 function card(d,i,en,name){
- const thumb=d.thumb?'<img src="../'+d.thumb+'" alt="">':'<div class="ph">'+esc(d.title.slice(0,1))+'</div>';
+ const thumb=d.thumb?'<img src="'+d.thumb+'" alt="">':'<div class="ph">'+esc(d.title.slice(0,1))+'</div>';
  return '<a class="card" href="pages/'+d.file+'.html"><div class="thumb">'+thumb+'</div>'+
  '<div class="bd"><div class="no">'+String(i+1).padStart(2,'0')+' <em>'+en+'</em></div>'+
  '<h4>'+esc(d.title)+'</h4><p>'+esc(d.desc||'PEST Wiki 档案条目')+'</p>'+
